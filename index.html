@@ -158,6 +158,12 @@ h1 .l{display:inline-block;font-variation-settings:"wdth" var(--wd,100),"wght" v
 .about .btn{background:var(--acc);color:#fff}
 .about .btn:hover{background:var(--bg);color:var(--ink)}
 .handle{font:500 15px var(--mono);margin-top:14px;color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.handle.mail{margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.handle a{color:var(--bg);text-decoration-color:color-mix(in srgb,var(--bg) 40%,transparent);text-underline-offset:3px;overflow-wrap:anywhere}
+.copy{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);background:transparent;color:var(--bg);font:500 13px var(--body)}
+.copy:hover{border-color:var(--acc)}
+.about .btn.alt{background:transparent;color:var(--bg);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--bg) 45%,transparent)}
+.about .btn.alt:hover{background:transparent;color:var(--bg);box-shadow:inset 0 0 0 1.5px var(--acc)}
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}}
 
 footer{border-top:1px solid var(--line)}
@@ -346,9 +352,10 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
     <h2>About</h2>
     <div>
       <p class="big">I photograph the places I move between: Sri Lanka and the United Kingdom. Mostly railways and trams, old buildings, and skies that are doing something.</p>
-      <p>New work goes up on my Instagram first. If a photograph here stays with you, send me a message there.</p>
-      <a class="btn" href="https://www.instagram.com/minmuthu_wickramarathne/">Message me on Instagram</a>
+      <p>New work goes up on my Instagram first. If a photograph here stays with you, message me there or send me an email.</p>
+      <div class="cta"><a class="btn" href="https://www.instagram.com/minmuthu_wickramarathne/">Message me on Instagram</a><a class="btn alt" href="mailto:minmuthuhasith@gmail.com">Email me</a></div>
       <p class="handle">instagram.com/minmuthu_wickramarathne</p>
+      <p class="handle mail"><a href="mailto:minmuthuhasith@gmail.com">minmuthuhasith@gmail.com</a><button class="copy" id="copyMail" type="button" aria-label="Copy email address">Copy</button></p>
     </div>
   </div>
 </section>
@@ -358,6 +365,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
   <div class="wrap fr">
     <p>© 2026 Minmuthu Wickramarathne. All photographs are the photographer's own.</p>
     <p class="mute">Built with WebGL and in-browser colour analysis. Earth imagery: NASA Visible Earth. No trackers. Press <kbd>/</kbd> to search.</p>
+    <a href="mailto:minmuthuhasith@gmail.com">minmuthuhasith@gmail.com</a>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
@@ -575,6 +583,8 @@ addEventListener('resize',()=>{if(lb.open){const a=AN.get(lbList[lbPos]);if(a)dr
 const cmd=$('#cmd'),q=$('#q'),res=$('#res');let hits=[],sel=0;
 const SECS=[['Selected work','work'],['On the rails','rail'],['Two islands','places'],['About','about']];
 const ITEMS=[
+  {k:'@',t:'Email Minmuthu',sub:'minmuthuhasith@gmail.com',x:'contact email mail',go:()=>{location.href='mailto:minmuthuhasith@gmail.com'}},
+  {k:'↗',t:'Instagram',sub:'@minmuthu_wickramarathne',x:'contact message',go:()=>{location.href='https://www.instagram.com/minmuthu_wickramarathne/'}},
   ...SECS.map(([t,id])=>({k:'§',t,sub:'Section',go:()=>document.getElementById(id).scrollIntoView({behavior:RM?'auto':'smooth'})})),
   ...FILTERS.map(([l],k)=>({k:'⌕',t:'Show '+l.toLowerCase(),sub:'Filter',go:()=>{setFilter(k,true);document.getElementById('work').scrollIntoView({behavior:RM?'auto':'smooth'})}})),
   ...P.map(p=>({p,t:p.t,sub:place(p),x:p.s.join(' '),go:()=>openLB(p.i)}))];
@@ -587,6 +597,7 @@ const mark=()=>res.querySelectorAll('li[role=option]').forEach((li,k)=>{li.setAt
 const pick=k=>{const it=hits[k];if(!it)return;cmd.close();it.go()};
 function openCmd(){if(lb.open)lb.close();q.value='';search();cmd.showModal();q.focus()}
 $('#openCmd').onclick=openCmd;
+$('#copyMail').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('minmuthuhasith@gmail.com');b.textContent='Copied'}catch(err){b.textContent='Copy failed'}setTimeout(()=>{b.textContent='Copy'},1500)};
 q.addEventListener('input',search);
 q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(hits.length-1,sel+1);mark()}if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,sel-1);mark()}if(e.key==='Enter'){e.preventDefault();pick(sel)}});
 res.addEventListener('click',e=>{const li=e.target.closest('li[data-k]');if(li)pick(+li.dataset.k)});
