@@ -245,6 +245,11 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
  .lbtop .x{background:rgba(0,0,0,.5);border-color:rgba(255,255,255,.3);color:#fff}
  .lbnav{position:fixed;inset:auto 0 0;z-index:2;margin:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);border-top:1px solid var(--line)}
 }
+@media(max-width:860px) and (max-height:740px){
+ h1{font-size:clamp(32px,9vw,44px);margin-bottom:14px}
+ .role{margin-bottom:8px}
+ .lede{font-size:15px;line-height:1.45;margin-bottom:16px}
+}
 @media(max-width:760px){
  .tabs{position:fixed;z-index:20;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:6px;border-radius:22px;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.35)}
  .tabs a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:54px;border-radius:16px;text-decoration:none;color:var(--mute);font-size:13px}
@@ -449,7 +454,7 @@ const ready=P.map(p=>(async()=>{
   loaded++;$('#ld').textContent=loaded;
   document.dispatchEvent(new CustomEvent('mwphoto',{detail:p}));
   return p})());
-Promise.all(ready).then(()=>{$('#meter').textContent=tainted?(FINE?'Click a photograph to open it':'Tap a photo to open it'):(FINE?'Drag to spin, click a photograph to open it':'Swipe to spin, tap a photo to open it')});
+Promise.all(ready).then(()=>{$('#meter').textContent=tainted?(FINE?'Click a photograph to open it':'Tap a photo to open it'):(FINE?'Drag to spin, click a photograph to open it':'Swipe to spin, tap to open')});
 
 /* ---------- gallery ---------- */
 const grid=$('#grid'),chips=$('#chips');
@@ -660,14 +665,23 @@ gl_FragColor=vec4(c,1.);}`;
   document.addEventListener('mwtheme',()=>BG.setStyle(C.bg));
 
   let rot=0,vel=RM?0:.14,lag=[0,0,0],mx=0,my=0,cmx=0,cmy=0,hover=null,last=performance.now(),vis=true,raf=0,drag=null,inside=false,frontI=-1;
-  const base={x:0,y:0,z:14},look=new THREE.Vector3(),ndc=new THREE.Vector2(),ray=new THREE.Raycaster();
+  const base={x:0,y:0,z:14,lift:.6},look=new THREE.Vector3(),ndc=new THREE.Vector2(),ray=new THREE.Raycaster();
   const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R3.setSize(w,h,false);const as=w/h;cam.aspect=as;
-    const wide=w>860;
-    const dh=(ROWS*TH+(ROWS-1)*GY+1)/2/FOV/(wide?1:.6),dw=(RAD+TW/2+.4)/FOV/as/(wide?.74:1.9);
-    base.z=Math.max(dh,dw);const vh=2*base.z*FOV,vw=vh*as;
-    ringG.position.set(wide?vw*.215:0,wide?.1:vh*.19,0);look.set(ringG.position.x*.35,ringG.position.y*.35,0);
+    if(w>860){   // desktop: ring to the right of the text
+      const dh=(ROWS*TH+(ROWS-1)*GY+1)/2/FOV,dw=(RAD+TW/2+.4)/FOV/as/.74;
+      base.z=Math.max(dh,dw);base.lift=.6;const vh=2*base.z*FOV,vw=vh*as;
+      ringG.position.set(vw*.215,.1,0);look.set(ringG.position.x*.35,ringG.position.y*.35,0);cam.clearViewOffset();
+    }else{       // phones and tablets: fit the ring into the free band between the top bar and the text
+      const hr=cv.getBoundingClientRect(),top=$('#nav').offsetHeight+14,
+        bottom=Math.max(top+150,$('.intro').getBoundingClientRect().top-hr.top-18),band=bottom-top,k=h/(2*FOV),ringH=ROWS*TH+(ROWS-1)*GY;
+      const dH=RAD+ringH*k/(band*.94),         // the front photos are RAD nearer the camera, so they set the height
+        dW=Math.hypot(k*RAD/(.47*w),RAD);      // the whole drum stays on screen, 3% in from each edge
+      base.z=Math.max(dH,dW);base.lift=0;ringG.position.set(0,0,0);look.set(0,0,0);
+      cam.setViewOffset(w,h,0,h/2-(top+bottom)/2,w,h);   // centre the ring in that band
+    }
     cam.updateProjectionMatrix()};
-  const ringRO=new ResizeObserver(size);ringRO.observe(cv);size();
+  const ringRO=new ResizeObserver(size);ringRO.observe(cv);ringRO.observe($('.intro'));size();
+  if(document.fonts)document.fonts.ready.then(size);
   const toNdc=e=>{const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);mx=ndc.x;my=ndc.y};
   cv.addEventListener('pointermove',e=>{toNdc(e);inside=true;
     if(drag){const d=e.clientX-drag.lx,now=performance.now(),dt=Math.max(8,now-drag.t);rot+=d*.006;drag.v=d*.006/(dt/1000);drag.lx=e.clientX;drag.t=now;drag.moved+=Math.abs(d)}});
@@ -684,7 +698,7 @@ gl_FragColor=vec4(c,1.);}`;
     rows.forEach((g,r)=>{lag[r]+=((r-(ROWS-1)/2)*vel*.15-lag[r])*Math.min(1,dt*3);g.rotation.y=rot+lag[r]});
     const hr=hero.getBoundingClientRect(),sp=Math.max(0,Math.min(1,-hr.top/hr.height));
     cmx+=(mx-cmx)*.05;cmy+=(my-cmy)*.05;
-    cam.position.set(base.x+cmx*.9,base.y+cmy*.7+.6,base.z+sp*5);cam.lookAt(look);
+    const par=FINE?1:0;cam.position.set(base.x+cmx*.9*par,base.y+cmy*.7*par+base.lift,base.z+sp*5);cam.lookAt(look);
     ringG.rotation.x=.1+sp*.5;ringG.rotation.z=-.04;
     hover=null;
     if(inside&&!drag&&FINE)hover=pickTile();
