@@ -1,0 +1,10 @@
+# Your originals stay on this computer: only the folder layout is kept in Git
+add-photos/**
+!add-photos/**/
+!add-photos/README.txt
+!add-photos/**/.gitkeep
+add-photos/added/
+
+.DS_Store
+__pycache__/
+.claude/

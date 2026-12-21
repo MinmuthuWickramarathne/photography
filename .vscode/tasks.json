@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Add photos and publish", "type": "shell", "command": "python3 tools/add_photos.py --push", "problemMatcher": []},
+    {"label": "Add photos (don't publish)", "type": "shell", "command": "python3 tools/add_photos.py", "problemMatcher": []},
+    {"label": "Preview site", "type": "shell", "command": "python3 -m http.server 8000 --bind 127.0.0.1", "isBackground": true, "problemMatcher": []}
+  ]
+}

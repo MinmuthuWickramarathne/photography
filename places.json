@@ -1,0 +1,175 @@
+{
+  "_note": "City or area name: [latitude, longitude]. Folder names inside add-photos/<country>/ are matched against these to place photos on the globe.",
+  "Nottingham": [
+    52.9548,
+    -1.1581
+  ],
+  "Sherwood Forest": [
+    53.2047,
+    -1.0726
+  ],
+  "London": [
+    51.5072,
+    -0.1276
+  ],
+  "Derby": [
+    52.9225,
+    -1.4746
+  ],
+  "Leicester": [
+    52.6369,
+    -1.1398
+  ],
+  "Birmingham": [
+    52.4862,
+    -1.8904
+  ],
+  "Manchester": [
+    53.4808,
+    -2.2426
+  ],
+  "Sheffield": [
+    53.3811,
+    -1.4701
+  ],
+  "Leeds": [
+    53.8008,
+    -1.5491
+  ],
+  "York": [
+    53.96,
+    -1.0873
+  ],
+  "Lincoln": [
+    53.2307,
+    -0.5406
+  ],
+  "Liverpool": [
+    53.4084,
+    -2.9916
+  ],
+  "Peak District": [
+    53.35,
+    -1.8333
+  ],
+  "Lake District": [
+    54.4609,
+    -3.0886
+  ],
+  "Oxford": [
+    51.752,
+    -1.2577
+  ],
+  "Cambridge": [
+    52.2053,
+    0.1218
+  ],
+  "Bath": [
+    51.3758,
+    -2.3599
+  ],
+  "Bristol": [
+    51.4545,
+    -2.5879
+  ],
+  "Brighton": [
+    50.8225,
+    -0.1372
+  ],
+  "Edinburgh": [
+    55.9533,
+    -3.1883
+  ],
+  "Glasgow": [
+    55.8642,
+    -4.2518
+  ],
+  "Cardiff": [
+    51.4816,
+    -3.1791
+  ],
+  "Colombo": [
+    6.9271,
+    79.8612
+  ],
+  "Mount Lavinia": [
+    6.8389,
+    79.8653
+  ],
+  "Negombo": [
+    7.2008,
+    79.8737
+  ],
+  "Kandy": [
+    7.2906,
+    80.6337
+  ],
+  "Galle": [
+    6.03,
+    80.2168
+  ],
+  "Ella": [
+    6.8667,
+    81.0466
+  ],
+  "Nuwara Eliya": [
+    6.9497,
+    80.7891
+  ],
+  "Sigiriya": [
+    7.957,
+    80.7603
+  ],
+  "Anuradhapura": [
+    8.3114,
+    80.4037
+  ],
+  "Polonnaruwa": [
+    7.9403,
+    81.0188
+  ],
+  "Jaffna": [
+    9.6615,
+    80.0255
+  ],
+  "Trincomalee": [
+    8.5874,
+    81.2152
+  ],
+  "Bentota": [
+    6.421,
+    79.998
+  ],
+  "Hikkaduwa": [
+    6.1395,
+    80.1063
+  ],
+  "Mirissa": [
+    5.9483,
+    80.4716
+  ],
+  "Matara": [
+    5.9549,
+    80.555
+  ],
+  "Dambulla": [
+    7.8742,
+    80.6511
+  ],
+  "Badulla": [
+    6.9934,
+    81.055
+  ],
+  "Haputale": [
+    6.768,
+    80.958
+  ],
+  "Batticaloa": [
+    7.731,
+    81.6747
+  ],
+  "Arugam Bay": [
+    6.8404,
+    81.8368
+  ]
+}
