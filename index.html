@@ -23,7 +23,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;display:block;dynamic-range-limit:no-limit}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0;font-variation-settings:"wdth" 100}
@@ -98,7 +98,11 @@ h1 .l{display:inline-block;font-variation-settings:"wdth" var(--wd,100),"wght" v
 .head p{color:var(--mute);max-width:52ch}
 
 /* gallery */
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips{display:grid;gap:10px;margin-bottom:28px}
+.crow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.clabel{color:var(--mute);font-size:14px;margin-right:4px}
+.more{display:flex;justify-content:center;margin-top:18px}
+.more .btn{min-width:220px;justify-content:center}
 .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;display:flex;align-items:center;gap:8px}
 .chip span{font:500 13px var(--mono);color:var(--mute)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -187,6 +191,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 .exif p{font-size:13px;color:var(--mute)}
 .exif p b{color:var(--ink);font-weight:500}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.tags .hdrb{border-color:var(--acc);color:var(--acc);font-weight:600}
 .tags span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
 .lbside h4{font:600 14px var(--body);margin:22px 0 8px;display:flex;justify-content:space-between;color:var(--ink)}
 .lbside h4 small{font:400 13px var(--body);color:var(--mute)}
@@ -270,8 +275,10 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
  .ph{margin-bottom:8px;border-radius:8px}
  .cap{display:none}
  .head{margin-bottom:18px}
- .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*max(5vw,16px)) 20px;padding:0 max(5vw,16px);scroll-padding-inline:max(5vw,16px);scroll-snap-type:x proximity;scrollbar-width:none}
- .chips::-webkit-scrollbar{display:none}
+ .chips{margin-bottom:20px}
+ .crow{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px);scroll-padding-inline:max(5vw,16px);scroll-snap-type:x proximity;scrollbar-width:none}
+ .crow::-webkit-scrollbar{display:none}
+ .clabel{flex:none;scroll-snap-align:start}
  .chip{flex:none;scroll-snap-align:start}
  .rc{flex-basis:80vw}
  .bar{grid-template-columns:8em minmax(0,1fr) 2.2em}
@@ -320,9 +327,10 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 
 <section class="band" id="work">
   <div class="wrap">
-    <div class="head"><h2>Selected work</h2><p id="count">48 photographs from Sri Lanka and the UK. Click any one for its camera settings and a live analysis of its light and colour.</p></div>
+    <div class="head"><h2>Selected work</h2><p id="count">Photographs from Sri Lanka and the UK. Click any one for its camera settings and a live analysis of its light and colour.</p></div>
     <div class="chips" id="chips" role="toolbar" aria-label="Filter photographs"></div>
     <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn alt" id="more" type="button" hidden>Show more</button></div>
   </div>
 </section>
 
@@ -364,7 +372,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 <footer class="band" style="padding-block:28px">
   <div class="wrap fr">
     <p>© 2026 Minmuthu Wickramarathne. All photographs are the photographer's own.</p>
-    <p class="mute">Built with WebGL and in-browser colour analysis. Earth imagery: NASA Visible Earth. No trackers. Press <kbd>/</kbd> to search.</p>
+    <p class="mute">Built with WebGL and in-browser colour analysis. HDR photos show at full brightness on HDR screens. Earth imagery: NASA Visible Earth. No trackers. Press <kbd>/</kbd> to search.</p>
     <a href="mailto:minmuthuhasith@gmail.com">minmuthuhasith@gmail.com</a>
     <a href="#top">Back to top ↑</a>
   </div>
@@ -409,7 +417,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 let RAW=[],PLACES={};
 try{[RAW,PLACES]=await Promise.all(['photos.json','places.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))}
 catch(e){document.getElementById('count').textContent='The photo list could not load. To preview on your computer, double-click "Preview site.command": opening index.html directly does not work.';throw e}
-const P=RAW.map(x=>({f:x.id,t:x.title||'Untitled',p:x.place||'',c:x.country||'',s:x.tags||[],w:x.width||3,h:x.height||2,cam:x.camera,lens:x.lens,fl:x.focal,fn:x.aperture,et:x.shutter,iso:x.iso,date:x.taken}));
+const P=RAW.map(x=>({f:x.id,t:x.title||'Untitled',p:x.place||'',c:x.country||'',s:x.tags||[],w:x.width||3,h:x.height||2,cam:x.camera,lens:x.lens,fl:x.focal,fn:x.aperture,et:x.shutter,iso:x.iso,date:x.taken,hdr:!!x.hdr}));
 const GEO=Object.fromEntries(Object.entries(PLACES).filter(([,v])=>Array.isArray(v)));
 const rank=a=>{const m=new Map();a.forEach(v=>m.set(v,(m.get(v)||0)+1));return [...m].sort((x,y)=>y[1]-x[1]).map(e=>e[0])};
 const COUNTRIES=rank(P.map(p=>p.c).filter(Boolean)),SUBJ=rank(P.flatMap(p=>p.s));
@@ -421,7 +429,7 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FINE=matchMedia('(pointer: fine)').matches;
 const place=p=>[p.p,p.c].filter(Boolean).join(', ');
 const coord=p=>{const g=GEO[p.p];if(!g)return p.c;const[a,b]=g;return `${Math.abs(a).toFixed(2)}° ${a>=0?'N':'S'}, ${Math.abs(b).toFixed(2)}° ${b>=0?'E':'W'}`};
-P.forEach((p,i)=>{p.i=i;p.src='photos/s/'+p.f+'.webp';p.big='photos/'+p.f+'.webp'});
+P.forEach((p,i)=>{p.i=i;p.src='photos/s/'+p.f+'.jpg';p.big='photos/'+p.f+'.jpg'});
 const N=P.length;$('#ldN').textContent=N;
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const taken=p=>{if(!p.date)return '';const[y,m,d]=p.date.split('-').map(Number);return `${d} ${MON[m-1]} ${y}`};
@@ -467,15 +475,22 @@ Promise.all(ready).then(()=>{$('#meter').textContent=tainted?(FINE?'Click a phot
 /* ---------- gallery ---------- */
 const grid=$('#grid'),chips=$('#chips');
 grid.innerHTML=P.map(p=>`<button class="ph" type="button" data-i="${p.i}" data-cur="View" aria-label="Open ${esc(p.t)}, ${esc(place(p))}"><img src="${p.src}" alt="${esc(p.t)}, ${esc(place(p))}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"><span class="cap"><b>${esc(p.t)}</b><span>${esc(place(p))}</span></span></button>`).join('');
-const FILTERS=[['All',()=>true],...COUNTRIES.map(c=>[c,p=>p.c===c]),...SUBJ.map(s=>[s,p=>p.s.includes(s)])];
-chips.innerHTML=FILTERS.map(([l,f],k)=>`<button class="chip" type="button" data-k="${k}" aria-pressed="false">${esc(l)}<span>${P.filter(f).length}</span></button>`).join('');
-let view=P.map(p=>p.i);
-const setFilter=(k,anim)=>{
+const PLACE_CHIPS=rank(P.map(p=>p.p).filter(Boolean)).filter(n=>P.filter(p=>p.p===n).length>=3);
+const FILTERS=[['All',()=>true],...COUNTRIES.map(c=>[c,p=>p.c===c]),...SUBJ.map(s=>[s,p=>p.s.includes(s)]),...PLACE_CHIPS.map(n=>[n,p=>p.p===n])];
+const chip=([l,f],k)=>`<button class="chip" type="button" data-k="${k}" aria-pressed="false">${esc(l)}<span>${P.filter(f).length}</span></button>`;
+const nTop=1+COUNTRIES.length+SUBJ.length;
+chips.innerHTML=`<div class="crow">${FILTERS.slice(0,nTop).map(chip).join('')}</div>`+(PLACE_CHIPS.length?`<div class="crow"><span class="clabel">Places</span>${FILTERS.slice(nTop).map((x,k)=>chip(x,k+nTop)).join('')}</div>`:'');
+const HDRN=P.filter(p=>p.hdr).length,PAGE=innerWidth<600?24:36,more=$('#more');
+let view=P.map(p=>p.i),limit=PAGE,cur=0;
+const setFilter=(k,anim,grow)=>{
   const items=[...grid.children],before=new Map(items.filter(e=>!e.hidden).map(e=>[e,e.getBoundingClientRect()]));
+  if(!grow)limit=PAGE;cur=k;
   const f=FILTERS[k][1];view=P.filter(f).map(p=>p.i);
-  items.forEach(e=>e.hidden=!f(P[e.dataset.i]));
+  const shown=new Set(view.slice(0,limit));
+  items.forEach(e=>e.hidden=!shown.has(+e.dataset.i));
+  more.hidden=view.length<=limit;more.textContent=`Show more · ${view.length-limit} left`;
   chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(+c.dataset.k===k)));
-  $('#count').textContent=k?`Showing ${view.length} of ${N} photographs: ${FILTERS[k][0].toLowerCase()}.`:`${N} photographs from Sri Lanka and the UK. Click any one for its camera settings and a live analysis of its light and colour.`;
+  $('#count').textContent=k?`Showing ${view.length} of ${N} photographs: ${FILTERS[k][0]}.`:`${N} photographs from Sri Lanka and the UK, ${HDRN} of them in HDR. Click any one for its camera settings and a live analysis of its light and colour.`;
   store.filter=FILTERS[k][0];save();
   if(!anim||RM)return;
   items.filter(e=>!e.hidden).forEach(e=>{const a=before.get(e),b=e.getBoundingClientRect();
@@ -483,6 +498,7 @@ const setFilter=(k,anim)=>{
     e.animate(kf,{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})});
 };
 chips.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c)setFilter(+c.dataset.k,true)});
+more.onclick=()=>{limit+=PAGE;setFilter(cur,true,true)};
 setFilter(Math.max(0,FILTERS.findIndex(f=>f[0]===store.filter)),false);
 grid.addEventListener('click',e=>{const b=e.target.closest('.ph');if(b)openLB(+b.dataset.i,view)});
 if(FINE&&!RM){
@@ -503,7 +519,7 @@ strip.addEventListener('click',e=>{const b=e.target.closest('.rc');if(b)openLB(+
 /* ---------- bars ---------- */
 const bars=(el,rows)=>{const m=Math.max(...rows.map(r=>r[1]));el.innerHTML=rows.map(([l,n],k)=>`<div class="bar"><span>${esc(l)}</span><i class="${k?'':'a'}" style="--w:${n/m*100}%"></i><b>${n}</b></div>`).join('')};
 bars($('#bCountry'),COUNTRIES.map(c=>[c,P.filter(p=>p.c===c).length]));
-bars($('#bSubject'),SUBJ.slice(0,6).map(s=>[s,P.filter(p=>p.s.includes(s)).length]));
+bars($('#bSubject'),SUBJ.slice(0,8).map(s=>[s,P.filter(p=>p.s.includes(s)).length]));
 
 /* ---------- lightbox with live image analysis ---------- */
 const lb=$('#lb'),lbI=$('#lbI');let lbList=[],lbPos=0;
@@ -564,7 +580,7 @@ function show(){
   $('#lbE').hidden=!p.cam;
   $('#lbE').innerHTML=p.cam?`${v.length?`<div class="v">${v.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}<p><b>${esc(p.cam)}</b>${p.lens?' · '+esc(p.lens):''}</p>${p.date?`<p>Taken ${esc(taken(p))}</p>`:''}`:'';
   $('#lbN').textContent=`${lbPos+1} of ${lbList.length}`;$('#lbT').textContent=p.t;$('#lbP').textContent=GEO[p.p]?`${place(p)} · ${coord(p)}`:place(p);
-  $('#lbTags').innerHTML=[p.c,...p.s].filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join('');
+  $('#lbTags').innerHTML=(p.hdr?'<span class="hdrb" title="Shown in full brightness on HDR screens">HDR</span>':'')+[p.c,...p.s].filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join('');
   if(!RM)lbI.animate([{opacity:0,transform:'scale(.97)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});
   ready[p.i].then(()=>{if(P[lbList[lbPos]]===p)showAnalysis(p)});
 }

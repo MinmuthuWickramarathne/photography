@@ -14,13 +14,23 @@ Live site: https://minmuthuwickramarathne.github.io/photography/
 For each photo, the tool:
 
 - crops plain white or grey frames
-- makes web copies (2048 px and 900 px WebP, without GPS or other hidden file data)
+- makes web copies (2048 px and 900 px JPEG, without GPS or other hidden file data), keeping the HDR of Lightroom HDR exports (see below)
 - reads the camera settings for the lightbox
 - puts the photo at the top of the site
 - moves your original into `add-photos/added/`
 
 It then commits and pushes, and GitHub Pages updates in a minute or two.
 Your originals never go to GitHub: `add-photos/` is ignored by Git.
+
+## HDR
+
+Export from Lightroom with **HDR output** on (JPEG). Those files hold your normal picture plus a "gain map" that tells HDR screens how much brighter each area can go. The tool resizes both and keeps your exact HDR settings (`tools/hdrjpeg.py`). Chrome, Edge and Safari then show the full HDR on HDR screens (recent MacBooks, iPhones, many Android phones); other screens show the normal picture. Photos shown in HDR get an **HDR** badge in the lightbox.
+
+If you change sizes or quality later, remake every copy from your originals with:
+
+```bash
+python3 tools/add_photos.py --rebuild-from ~/Desktop/PhotosForWebsite
+```
 
 ## Change or remove photos
 
@@ -43,6 +53,7 @@ Opening `index.html` directly doesn't load the photos, because browsers block th
 - `places.json`: coordinates of places for the globe
 - `photos/` and `photos/s/`: large and small web copies
 - `tools/add_photos.py`: the add-photos tool (Python 3 + Pillow: `python3 -m pip install pillow`)
+- `tools/hdrjpeg.py`: resizes photos while keeping their HDR gain map
 
 ## First-time GitHub setup
 

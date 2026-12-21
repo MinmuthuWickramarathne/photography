@@ -5,7 +5,8 @@ Drop exported photos into add-photos/<Country>/ or add-photos/<Country>/<City>/,
 then run this (or double-click "Add photos.command"). For each new photo it:
 
   * crops plain white or grey borders (Instagram-style frames)
-  * makes two web copies: photos/<id>.webp (2048 px) and photos/s/<id>.webp (900 px)
+  * makes two web copies, photos/<id>.jpg (2048 px) and photos/s/<id>.jpg (900 px), keeping
+    the HDR of Lightroom HDR exports (see hdrjpeg.py) and leaving out GPS and other metadata
   * reads the camera settings (camera, lens, focal length, aperture, shutter, ISO, date)
   * adds an entry to the top of photos.json
   * moves your original into add-photos/added/ so it is not processed twice
@@ -15,6 +16,8 @@ The file name becomes the title, and #words become tags:
 
 It also removes entries whose web copy you deleted from photos/.
 With --push it then commits the site files and pushes them to GitHub.
+With --rebuild-from <folder> it remakes every web copy from the originals in that folder
+(matched by file name and checked by content), for example after changing sizes.
 """
 import argparse, hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
@@ -23,6 +26,9 @@ try:
     from PIL import Image, ImageChops, ImageOps
 except ImportError:
     sys.exit("Pillow is missing. Install it once with:\n  python3 -m pip install pillow")
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import hdrjpeg  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "add-photos"
@@ -68,15 +74,15 @@ def parse_name(stem):
     return title, list(dict.fromkeys(tags)), camera_like
 
 
-def trim_borders(im):
-    """Crop a plain border (all four corners the same colour) such as an Instagram frame."""
+def border_box(im):
+    """Box that crops a plain border (all four corners the same colour), such as an Instagram frame, or None."""
     small = im.copy()
     small.thumbnail((900, 900))
     w, h = small.size
     px = small.load()
     corners = [px[1, 1], px[w - 2, 1], px[1, h - 2], px[w - 2, h - 2]]
     if max(abs(a[i] - b[i]) for a in corners for b in corners for i in range(3)) > 12:
-        return im
+        return None
     bg = Image.new("RGB", small.size, tuple(sum(c[i] for c in corners) // 4 for i in range(3)))
     r, g, b = ImageChops.difference(small, bg).split()
     mask = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: 255 if v > 10 else 0)
@@ -91,9 +97,14 @@ def trim_borders(im):
 
     t, btm, l, rt = edge(rows), edge(rows[::-1]), edge(cols), edge(cols[::-1])
     if t + btm + l + rt == 0 or (t + btm) > h * 0.85 or (l + rt) > w * 0.85:
-        return im
+        return None
     sx, sy, pad = im.width / w, im.height / h, 2
-    return im.crop((int((l + pad) * sx), int((t + pad) * sy), int((w - rt - pad) * sx), int((h - btm - pad) * sy)))
+    return (int((l + pad) * sx), int((t + pad) * sy), int((w - rt - pad) * sx), int((h - btm - pad) * sy))
+
+
+def make_copies(src, pid):
+    """Write photos/<pid>.jpg and photos/s/<pid>.jpg. Returns (has_hdr, (width, height) of the large copy)."""
+    return hdrjpeg.web_copies(src, [(BIG / f"{pid}.jpg", BIG_PX), (SMALL / f"{pid}.jpg", SMALL_PX)], crop=border_box)
 
 
 def exif_fields(im):
@@ -137,17 +148,20 @@ def main():
     ap = argparse.ArgumentParser(description="Add photos from add-photos/ to the site.")
     ap.add_argument("--push", action="store_true", help="commit the site files and push to GitHub afterwards")
     ap.add_argument("--dry-run", action="store_true", help="show what would happen without changing anything")
+    ap.add_argument("--rebuild-from", metavar="FOLDER", help="remake all web copies from the originals in FOLDER")
     args = ap.parse_args()
+    if args.rebuild_from:
+        return rebuild(Path(args.rebuild_from).expanduser(), args.push)
 
     photos = load_json(MANIFEST, [])
     # entries whose web copy was deleted from photos/ come off the site first,
     # so their originals can be added again in the same run
-    removed = [p for p in photos if not (BIG / f"{p['id']}.webp").exists()]
+    removed = [p for p in photos if not (BIG / f"{p['id']}.jpg").exists()]
     photos = [p for p in photos if p not in removed]
     for p in removed:
         print(f"{'Would remove' if args.dry_run else 'Removed'} \"{p['title']}\" (its file was deleted from photos/)")
         if not args.dry_run:
-            (SMALL / f"{p['id']}.webp").unlink(missing_ok=True)
+            (SMALL / f"{p['id']}.jpg").unlink(missing_ok=True)
     places = {k: v for k, v in load_json(PLACES, {}).items() if isinstance(v, list)}
     place_names = {k.lower(): k for k in places}
     known = {p.get("hash"): p for p in photos if p.get("hash")}
@@ -190,33 +204,23 @@ def main():
             pid = f"{base}-{n}"
             n += 1
 
-        print(f"Adding  {rel}  ->  \"{title}\"")
+        print(f"Adding  {rel}  ->  \"{title}\"", flush=True)
         if args.dry_run:
             ids.add(pid)
             planned += 1
             continue
         with Image.open(f) as src:
             meta = exif_fields(src)
-            im = ImageOps.exif_transpose(src)
-            if im.mode in ("RGBA", "LA", "P"):
-                im = im.convert("RGBA")
-                flat = Image.new("RGB", im.size, (255, 255, 255))
-                flat.paste(im, mask=im.split()[-1])
-                im = flat
-            im = trim_borders(im.convert("RGB"))
-        big = im.copy()
-        big.thumbnail((BIG_PX, BIG_PX), Image.LANCZOS)
-        big.save(BIG / f"{pid}.webp", quality=80, method=5)      # saved without EXIF or GPS
-        sm = im.copy()
-        sm.thumbnail((SMALL_PX, SMALL_PX), Image.LANCZOS)
-        sm.save(SMALL / f"{pid}.webp", quality=78, method=5)
+        hdr, (width, height) = make_copies(f, pid)
 
         entry = {"id": pid, "title": title}
         if place:
             entry["place"] = place
         if country:
             entry["country"] = country
-        entry.update({"tags": tags, "width": big.width, "height": big.height})
+        entry.update({"tags": tags, "width": width, "height": height})
+        if hdr:
+            entry["hdr"] = True
         entry.update(meta)
         entry.update({"original": f.name, "hash": digest})
         added.append(entry)
@@ -240,6 +244,32 @@ def main():
 
     if args.push and not args.dry_run:
         publish(added, removed)
+
+
+def rebuild(folder, push):
+    photos = load_json(MANIFEST, [])
+    found = {}
+    for root in (folder, DONE):
+        for f in root.rglob("*") if root.exists() else []:
+            if f.is_file() and f.suffix.lower() in IMAGE_TYPES:
+                found.setdefault(f.name, []).append(f)
+    missing = []
+    for n, p in enumerate(photos, 1):
+        src = next((f for f in found.get(p.get("original", ""), []) if not p.get("hash") or sha1(f) == p["hash"]), None)
+        if not src:
+            missing.append(p["title"])
+            continue
+        print(f"[{n}/{len(photos)}] {p['title']}", flush=True)
+        hdr, (p["width"], p["height"]) = make_copies(src, p["id"])
+        p.pop("hdr", None)
+        if hdr:
+            p["hdr"] = True
+        for old in (BIG / f"{p['id']}.webp", SMALL / f"{p['id']}.webp"):
+            old.unlink(missing_ok=True)
+    MANIFEST.write_text(json.dumps(photos, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"\nRebuilt {len(photos) - len(missing)} photos." + (f" Originals not found for: {', '.join(missing)}" if missing else ""))
+    if push:
+        publish([], [])
 
 
 def move_done(f, rel):
