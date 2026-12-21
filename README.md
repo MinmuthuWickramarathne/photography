@@ -38,7 +38,7 @@ Opening `index.html` directly doesn't load the photos, because browsers block th
 
 ## Files
 
-- `index.html`: the whole site: layout, styles and scripts (three.js from cdnjs for the 3D ring)
+- `index.html`: the whole site: layout, styles and scripts (three.js from cdnjs for the 3D ring and globe; NASA Earth imagery is loaded from jsDelivr when visitors scroll near the globe)
 - `photos.json`: every photo's title, place, tags and camera settings, in display order
 - `places.json`: coordinates of places for the globe
 - `photos/` and `photos/s/`: large and small web copies

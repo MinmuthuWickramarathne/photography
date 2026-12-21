@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Minmuthu Wickramarathne photography</title>
 <meta name="description" content="Photography by Minmuthu Wickramarathne: railways, trams, architecture and skylines from Sri Lanka and the United Kingdom.">
 <meta property="og:title" content="Minmuthu Wickramarathne photography">
@@ -69,7 +69,7 @@ kbd{font:500 13px var(--mono);padding:2px 6px;border:1px solid var(--line);borde
 .rec{position:absolute;top:2px;right:34px;display:flex;align-items:center;gap:8px}
 .rec i{width:9px;height:9px;border-radius:50%;background:var(--acc);animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{opacity:.2}}
-.meter{position:absolute;top:2px;left:34px}
+.meter{position:absolute;top:-4px;left:30px;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent)}
 .meter b{color:var(--ink);font-weight:500}
 .intro{position:relative;z-index:2;width:100%;padding:0 max(5vw,16px) clamp(40px,7vh,88px)}
 .intro>*{max-width:560px}
@@ -137,7 +137,9 @@ h1 .l{display:inline-block;font-variation-settings:"wdth" var(--wd,100),"wght" v
 /* places */
 .pl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .globe{position:relative}
-#globe{width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab}
+#globe{position:relative;z-index:1;width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab}
+#earth{position:absolute;left:0;top:0;width:100%;aspect-ratio:1;display:block;pointer-events:none;opacity:0;transition:opacity 1.2s}
+#earth.on{opacity:1}
 .gcap{color:var(--mute);font-size:14px;text-align:center;margin-top:6px}
 .ptext h2{margin-bottom:18px}
 .ptext>p{color:var(--mute);margin-bottom:32px;max-width:52ch}
@@ -218,6 +220,51 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 .cur span{position:absolute;left:-40px;top:36px;width:80px;text-align:center;font:500 13px var(--mono);color:#fff;opacity:0;transition:opacity .2s;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .cur.on span{opacity:1}
 
+/* phones */
+.tabs{display:none}
+.anD{margin-top:20px;border-top:1px solid var(--line)}
+.anD summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:48px;font:600 15px var(--body);cursor:pointer}
+.anD summary::-webkit-details-marker{display:none}
+.anD summary::after{content:"";width:8px;height:8px;margin-right:4px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+.anD[open] summary::after{transform:rotate(-135deg)}
+.anD #an>h4:first-child{margin-top:4px}
+@media(max-width:860px){
+ h1{font-size:clamp(36px,10.4vw,76px);--wd:86}
+ .role{font-size:14px;margin-bottom:12px}
+ .lede{font-size:16px;margin-bottom:22px}
+ .rec{display:none}
+ .hud{inset:76px 16px 20px}
+ #lb{overflow-y:auto;background:var(--panel)}
+ .lbw{display:block;height:auto}
+ .lbimg{display:block;padding:60px 0 0;background:#000}
+ .lbimg img{height:auto;max-height:66svh;width:100%;object-fit:contain;border-radius:0;box-shadow:none}
+ .lbside{border:0;padding:18px max(18px,env(safe-area-inset-left,0px)) calc(100px + env(safe-area-inset-bottom,0px))}
+ .lbside h3{font-size:26px}
+ .lbtop{position:fixed;inset:0 0 auto;z-index:2;margin:0;padding:calc(8px + env(safe-area-inset-top,0px)) 14px 8px;background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,0))}
+ .lbtop .mute{color:#fff}
+ .lbtop .x{background:rgba(0,0,0,.5);border-color:rgba(255,255,255,.3);color:#fff}
+ .lbnav{position:fixed;inset:auto 0 0;z-index:2;margin:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);border-top:1px solid var(--line)}
+}
+@media(max-width:760px){
+ .tabs{position:fixed;z-index:20;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:6px;border-radius:22px;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.35)}
+ .tabs a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:54px;border-radius:16px;text-decoration:none;color:var(--mute);font-size:13px}
+ .tabs a.on{color:var(--ink);background:var(--bg)}
+ .tabs a.on svg{color:var(--acc)}
+ .tabs svg{width:22px;height:22px}
+ .intro{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+}
+@media(max-width:600px){
+ .grid{columns:2;column-gap:8px}
+ .ph{margin-bottom:8px;border-radius:8px}
+ .cap{display:none}
+ .head{margin-bottom:18px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*max(5vw,16px)) 20px;padding:0 max(5vw,16px);scroll-padding-inline:max(5vw,16px);scroll-snap-type:x proximity;scrollbar-width:none}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{flex:none;scroll-snap-align:start}
+ .rc{flex-basis:80vw}
+ .bar{grid-template-columns:8em minmax(0,1fr) 2.2em}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -233,6 +280,13 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
   <button class="kbtn" id="openCmd" type="button" aria-label="Search photographs and sections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button>
   <i class="prog" id="prog"></i>
 </header>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Work</span></a>
+  <a href="#rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M8.5 16l-2.5 5M15.5 16l2.5 5"/></svg><span>Rail</span></a>
+  <a href="#places"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>Places</span></a>
+  <a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>About</span></a>
+</nav>
 
 <main>
 <section class="hero" id="top" aria-label="Introduction">
@@ -272,7 +326,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 
 <section class="band" id="places">
   <div class="wrap pl">
-    <div class="globe"><canvas id="globe" role="img" aria-label="Globe marking Nottingham, London, Colombo and Galle, with an arc from Nottingham to Colombo and today's day and night shading"></canvas><p class="gcap">Shading shows day and night right now. Drag to turn the globe.</p></div>
+    <div class="globe"><canvas id="earth" aria-hidden="true"></canvas><canvas id="globe" role="img" aria-label="Globe marking Nottingham, London, Colombo and Galle, with an arc from Nottingham to Colombo and live sunlight and city lights"></canvas><p class="gcap"><span id="gLive">Sunlight and city lights as they are right now.</span> Drag to turn the globe.</p></div>
     <div class="ptext">
       <h2>Two islands, 8,792 km apart</h2>
       <p>Great Britain and Sri Lanka. The arc is the great-circle route from Nottingham to Colombo; each dot grows with the number of photographs taken there.</p>
@@ -298,7 +352,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 <footer class="band" style="padding-block:28px">
   <div class="wrap fr">
     <p>© 2026 Minmuthu Wickramarathne. All photographs are the photographer's own.</p>
-    <p class="mute">Built with WebGL and in-browser colour analysis. No trackers. Press <kbd>/</kbd> to search.</p>
+    <p class="mute">Built with WebGL and in-browser colour analysis. Earth imagery: NASA Visible Earth. No trackers. Press <kbd>/</kbd> to search.</p>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
@@ -312,6 +366,8 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
       <p class="mute" id="lbP"></p>
       <div class="exif" id="lbE"></div>
       <p class="tags" id="lbTags"></p>
+      <details class="anD" id="anD" open>
+      <summary>Light and colour analysis</summary>
       <div id="an">
         <h4>Histogram <small>red, green, blue, luminance</small></h4><canvas id="hist"></canvas>
         <h4>Tonal zones <small>0 black to 10 white</small></h4><div class="zones" id="zones"></div>
@@ -319,6 +375,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--bg) 94%,transparent)}
         <dl class="stats" id="stats"></dl>
       </div>
       <p class="na" id="na" hidden>Colour analysis appears once the photograph has loaded from this site.</p>
+      </details>
       <div class="lbnav"><button id="lbPrev" type="button">← Previous</button><button id="lbNext" type="button">Next →</button></div>
     </aside>
   </div>
@@ -379,7 +436,7 @@ const tc=()=>{const s=(performance.now()-t0)/1000;$('#tc').textContent=`${pad(Ma
 const prog=$('#prog'),ap=$('#ap');
 const onScroll=()=>{const h=document.documentElement,m=h.scrollHeight-h.clientHeight,f=m>0?h.scrollY/m:0;prog.style.transform=`scaleX(${f})`;ap.style.transform=`rotate(${h.scrollY*.25}deg)`};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
-const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.links a,.tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 ['work','rail','places','about'].forEach(id=>secObs.observe(document.getElementById(id)));
 
 /* ---------- photo loading (blob URLs keep WebGL and canvas analysis untainted) ---------- */
@@ -392,7 +449,7 @@ const ready=P.map(p=>(async()=>{
   loaded++;$('#ld').textContent=loaded;
   document.dispatchEvent(new CustomEvent('mwphoto',{detail:p}));
   return p})());
-Promise.all(ready).then(()=>{$('#meter').textContent=tainted?'Click a photograph to open it':'Drag to spin, click a photograph to open it'});
+Promise.all(ready).then(()=>{$('#meter').textContent=tainted?(FINE?'Click a photograph to open it':'Tap a photo to open it'):(FINE?'Drag to spin, click a photograph to open it':'Swipe to spin, tap a photo to open it')});
 
 /* ---------- gallery ---------- */
 const grid=$('#grid'),chips=$('#chips');
@@ -483,6 +540,8 @@ function showAnalysis(p){
   const rows=[['Brightness',a.mean/255,Math.round(a.mean/255*100)+'%'],['Contrast',Math.min(1,a.sd/110),Math.round(a.sd/2.55)+'%'],['Warmth',Math.min(1,Math.abs(w)/30),(w>=0?'+':'−')+Math.abs(w).toFixed(0)+(w>=0?' warm':' cool')],['Clipped',Math.min(1,(a.clipH+a.clipS)*10),((a.clipH+a.clipS)*100).toFixed(1)+'%']];
   $('#stats').innerHTML=rows.map(([l,v,t])=>`<div><dt>${l}</dt><u style="--w:${v*100}%"></u><dd>${t}</dd></div>`).join('');
 }
+const anD=$('#anD');anD.open=innerWidth>860;
+anD.addEventListener('toggle',()=>{const p=P[lbList[lbPos]];if(anD.open&&p&&lb.open)showAnalysis(p)});
 $('#pal').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const h=b.dataset.h;try{await navigator.clipboard.writeText(h);b.lastChild.textContent='Copied'}catch(err){b.lastChild.textContent=h}setTimeout(()=>{b.lastChild.textContent=h},1200)});
 function show(){
   const p=P[lbList[lbPos]];
@@ -593,7 +652,8 @@ gl_FragColor=vec4(c,1.);}`;
     const mesh=new THREE.Mesh(geo,m);mesh.rotation.y=(c+(r%2)*.5)/COLS*Math.PI*2;mesh.userData={i:pi,on:0};rows[r].add(mesh);return mesh});
   const aniso=R3.capabilities.getMaxAnisotropy();
   const setTex=p=>{if(!p.safe||!p.img.naturalWidth)return;tiles.filter(m=>m.userData.i===p.i).forEach(m=>{
-    const t=new THREE.Texture(p.img);t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=aniso;t.needsUpdate=true;
+    const k=Math.min(1,(FINE?768:480)/p.img.naturalWidth),c2=document.createElement('canvas');c2.width=Math.round(p.img.naturalWidth*k);c2.height=Math.round(p.img.naturalHeight*k);c2.getContext('2d').drawImage(p.img,0,0,c2.width,c2.height);
+    const t=new THREE.CanvasTexture(c2);t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=aniso;
     const pa=TW/TH,ia=p.w/p.h;m.material.uniforms.sc.value.set(ia>pa?pa/ia:1,ia>pa?1:ia/pa);m.material.uniforms.map.value=t;m.userData.on=1})};
   document.addEventListener('mwphoto',e=>setTex(e.detail));
   P.forEach(p=>{if(p.img)setTex(p)});
@@ -603,7 +663,7 @@ gl_FragColor=vec4(c,1.);}`;
   const base={x:0,y:0,z:14},look=new THREE.Vector3(),ndc=new THREE.Vector2(),ray=new THREE.Raycaster();
   const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R3.setSize(w,h,false);const as=w/h;cam.aspect=as;
     const wide=w>860;
-    const dh=(ROWS*TH+(ROWS-1)*GY+1)/2/FOV/(wide?1:.6),dw=(RAD+TW/2+.4)/FOV/as/(wide?.74:1.35);
+    const dh=(ROWS*TH+(ROWS-1)*GY+1)/2/FOV/(wide?1:.6),dw=(RAD+TW/2+.4)/FOV/as/(wide?.74:1.9);
     base.z=Math.max(dh,dw);const vh=2*base.z*FOV,vw=vh*as;
     ringG.position.set(wide?vw*.215:0,wide?.1:vh*.19,0);look.set(ringG.position.x*.35,ringG.position.y*.35,0);
     cam.updateProjectionMatrix()};
@@ -655,6 +715,55 @@ function sun(ms){const n=(ms-Date.UTC(2000,0,1,12))/864e5,Lm=(280.46+.9856474*n)
   return[dec/D,((ra/D-gmst)%360+540)%360-180]}
 const A=vec(...(GEO.Nottingham||[52.95,-1.16])),B=vec(...(GEO.Colombo||[6.93,79.86])),om=Math.acos(A[0]*B[0]+A[1]*B[1]+A[2]*B[2]);
 const slerp=t=>{const a=Math.sin((1-t)*om)/Math.sin(om),b=Math.sin(t*om)/Math.sin(om);return[A[0]*a+B[0]*b,A[1]*a+B[1]*b,A[2]*a+B[2]*b]};
+const TEX='https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/';
+const EV=`varying vec2 vUv;varying vec3 vN;varying vec3 vT;
+void main(){vUv=uv;vec3 t=vec3(position.z,0.,-position.x);if(length(t)<1e-4)t=vec3(1.,0.,0.);
+vN=normalize(mat3(modelMatrix)*normal);vT=normalize(mat3(modelMatrix)*t);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const EF=`uniform sampler2D dayT,nightT,specT,normT;uniform vec3 sun;varying vec2 vUv;varying vec3 vN;varying vec3 vT;
+void main(){
+ vec3 N=normalize(vN),T=normalize(vT),Bn=normalize(cross(N,T)),L=normalize(sun),V=vec3(0.,0.,1.);
+ float water=texture2D(specT,vUv).r;
+ vec3 m=texture2D(normT,vUv).xyz*2.-1.;
+ vec3 n=normalize(mix(normalize(T*m.x+Bn*m.y+N*max(m.z,.2)),N,water));      // relief on land, flat sea
+ float g=dot(N,L),day=smoothstep(-.1,.14,g);                                  // soft terminator
+ vec3 dc=texture2D(dayT,vUv).rgb,nc=texture2D(nightT,vUv).rgb;
+ vec3 H=normalize(L+V);float hn=max(dot(N,H),0.);
+ vec3 glint=vec3(1.,.92,.78)*(pow(hn,70.)*.7+pow(hn,9.)*.07)*water;          // sun on the sea
+ vec3 lit=dc*(.05+1.15*max(dot(n,L),0.))+glint*day;
+ vec3 dark=nc*vec3(1.,.8,.52)*2.+dc*.03;                                        // city lights
+ vec3 c=mix(dark,lit,day);
+ c+=vec3(.55,.24,.08)*(1.-smoothstep(0.,.22,abs(g)))*.16;                       // dusk band
+ float rim=pow(1.-max(N.z,0.),2.6);
+ c=mix(c,vec3(.36,.6,1.)*(.12+.9*smoothstep(-.25,.5,g)),rim*.6);               // air at the limb
+ gl_FragColor=vec4(c,1.);}`;
+const AV=`varying vec3 vN;void main(){vN=normalize(mat3(modelMatrix)*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const AF=`uniform vec3 sun;varying vec3 vN;
+void main(){float i=pow(smoothstep(0.,.37,abs(vN.z)),3.2);
+ vec3 d=normalize(vec3(vN.xy,0.)+1e-5),L=normalize(sun);float s=smoothstep(-.45,.55,dot(d,L)*.85+L.z*.25);
+ float a=clamp(i*(.1+.75*s),0.,1.);gl_FragColor=vec4(vec3(.34,.6,1.)*a,a);}`;
+let earth=null;
+function earthInit(){
+  if(earth!==null||!window.THREE)return;earth=false;
+  const cv=$('#earth');let r;
+  try{r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return}
+  if(!r.getContext())return;
+  r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.setClearColor(0,0);
+  const h=1/.72,cam=new THREE.OrthographicCamera(-h,h,h,-h,.1,100);cam.position.z=10;   // 1 unit = the overlay's globe radius
+  const scene=new THREE.Scene(),tilt=new THREE.Group(),spin=new THREE.Group();scene.add(tilt);tilt.add(spin);
+  const loader=new THREE.TextureLoader();loader.setCrossOrigin('anonymous');
+  const load=n=>new Promise((ok,no)=>loader.load(TEX+n,t=>{t.anisotropy=r.capabilities.getMaxAnisotropy();ok(t)},undefined,no));
+  const U={dayT:{value:null},nightT:{value:null},specT:{value:null},normT:{value:null},sun:{value:new THREE.Vector3(1,0,0)}};
+  Promise.all(['earth_atmos_2048.jpg','earth_lights_2048.png','earth_specular_2048.jpg','earth_normal_2048.jpg'].map(load)).then(([d,n,sp,nm])=>{
+    U.dayT.value=d;U.nightT.value=n;U.specT.value=sp;U.normT.value=nm;
+    const ball=new THREE.Mesh(new THREE.SphereGeometry(1,128,96),new THREE.ShaderMaterial({uniforms:U,vertexShader:EV,fragmentShader:EF}));
+    ball.rotation.y=-Math.PI/2;spin.add(ball);   // texture frame -> the overlay's longitude frame
+    scene.add(new THREE.Mesh(new THREE.SphereGeometry(1.08,96,64),new THREE.ShaderMaterial({uniforms:{sun:U.sun},vertexShader:AV,fragmentShader:AF,side:THREE.BackSide,transparent:true,depthWrite:false,premultipliedAlpha:true})));
+    earth={r,cam,scene,tilt,spin,U,cv};cv.classList.add('on');
+    if(!graf)graf=requestAnimationFrame(globe);
+  }).catch(()=>{earth=false});
+}
+const llText=(la,lo)=>`${Math.abs(la).toFixed(1)}° ${la>=0?'N':'S'}, ${Math.abs(lo).toFixed(1)}° ${lo>=0?'E':'W'}`;
+let capT=-9;
 function globe(now){
   graf=0;
   const w=gc.clientWidth;if(!w)return;const dpr=Math.min(devicePixelRatio||1,2);
@@ -662,8 +771,14 @@ function globe(now){
   const x=gx;x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,w,w);
   const t=now/1000,lon0=g0.lon+gd.lon+(RM?0:Math.sin(t*.12)*22),lat0=Math.max(-60,Math.min(70,g0.lat+gd.lat)),R=w*.36,cx=w/2,cy=w/2;
   const ink=rgb(C.ink),bg=rgb(C.bg),pan=rgb(C.panel),day=rgb(mix(pan,ink,.2)),night=rgb(mix(bg,[0,0,0],.25));
-  // day/night shading, per pixel on a small buffer
-  const sv=rot3(vec(...sun(Date.now())),lon0,lat0),dd=simg.data;
+  const ss=sun(Date.now()),sv=rot3(vec(...ss),lon0,lat0),dd=simg.data;
+  if(t-capT>1){capT=t;$('#gLive').textContent=`Live sunlight: right now the sun is overhead at ${llText(ss[0],ss[1])}.`}
+  if(earth){
+    const px=Math.round(w*dpr);if(earth.cv.width!==px)earth.r.setSize(w,w,false);
+    earth.U.sun.value.set(sv[0],sv[1],sv[2]);earth.tilt.rotation.x=lat0*D;earth.spin.rotation.y=-lon0*D;
+    earth.r.render(earth.scene,earth.cam);
+  }else{
+  // fallback: drawn day/night shading, per pixel on a small buffer
   for(let j=0;j<SN;j++)for(let i=0;i<SN;i++){const u=i/(SN-1)*2-1,v=1-j/(SN-1)*2,r2=u*u+v*v,o=(j*SN+i)*4;
     if(r2>1){dd[o+3]=0;continue}const z=Math.sqrt(1-r2),lit=u*sv[0]+v*sv[1]+z*sv[2],f=Math.max(0,Math.min(1,(lit+.08)/.16)),rim=.82+.18*z;
     for(let c=0;c<3;c++)dd[o+c]=(night[c]+(day[c]-night[c])*f)*rim;dd[o+3]=255}
@@ -674,6 +789,7 @@ function globe(now){
   const line=pts=>{x.beginPath();let pen=false;pts.forEach(ll=>{const p=rot3(vec(...ll),lon0,lat0);if(p[2]>0){pen?x.lineTo(cx+R*p[0],cy-R*p[1]):x.moveTo(cx+R*p[0],cy-R*p[1]);pen=true}else pen=false});x.stroke()};
   for(let lo=-180;lo<180;lo+=20){const a=[];for(let la=-90;la<=90;la+=3)a.push([la,lo]);line(a)}
   for(let la=-80;la<=80;la+=20){const a=[];for(let lo=-180;lo<=180;lo+=3)a.push([la,lo]);line(a)}
+  }
   // arc, lifted off the surface
   const pr=(v,h)=>{const p=rot3(v,lon0,lat0);return[cx+R*p[0]*h,cy-R*p[1]*h,p[2]>0||(p[0]*p[0]+p[1]*p[1])*h*h>1]};
   x.strokeStyle=C.acc;x.lineWidth=2;x.beginPath();let pen=false;
@@ -689,9 +805,10 @@ function globe(now){
     const mid=g.reduce((s,v)=>s+v.Y,0)/g.length,lx=(side<0?Math.min(...g.map(v=>v.X-v.r)):Math.max(...g.map(v=>v.X+v.r)))+side*34;
     g.forEach((v,k)=>{const ly=mid+(k-(g.length-1)/2)*20,txt=`${v.pl.n} · ${v.pl.k}`,tw=x.measureText(txt).width;
       x.beginPath();x.moveTo(v.X+side*v.r,v.Y);x.lineTo(lx,ly);x.strokeStyle=C.mute;x.lineWidth=1;x.stroke();
-      let tx=side>0?lx+5:lx-5-tw;tx=Math.max(4,Math.min(w-tw-4,tx));x.fillStyle=C.ink;x.fillText(txt,tx,ly)})});
+      let tx=side>0?lx+5:lx-5-tw;tx=Math.max(4,Math.min(w-tw-4,tx));x.lineJoin='round';x.lineWidth=4;x.strokeStyle=C.bg;x.strokeText(txt,tx,ly);x.fillStyle=C.ink;x.fillText(txt,tx,ly)})});
   if(gvis&&!RM)graf=requestAnimationFrame(globe);
 }
+const earthObs=new IntersectionObserver(es=>{if(es[0].isIntersecting){earthObs.disconnect();earthInit()}},{rootMargin:'900px 0px'});earthObs.observe(gc);
 const globeObs=new IntersectionObserver(es=>{gvis=es[0].isIntersecting;if(gvis&&!graf)graf=requestAnimationFrame(globe)});globeObs.observe(gc);
 const globeRO=new ResizeObserver(()=>{if(!graf)graf=requestAnimationFrame(globe)});globeRO.observe(gc);
 document.addEventListener('mwtheme',()=>{if(!graf)graf=requestAnimationFrame(globe)});
