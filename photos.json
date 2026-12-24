@@ -1,5 +1,136 @@
 [
   {
+    "id": "churchyard-above-the-bay",
+    "title": "Churchyard above the bay",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast",
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/60",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "Churchyard above the bay #coast #nature.jpg",
+    "hash": "34a5085ab15773c391db05f4f985d09999c5c646"
+  },
+  {
+    "id": "low-tide-morecambe-bay",
+    "title": "Low tide, Morecambe Bay",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast",
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 756,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 6.3,
+    "shutter": "1/50",
+    "iso": 1600,
+    "taken": "2026-12-23",
+    "original": "Low tide, Morecambe Bay #coast #nature.jpg",
+    "hash": "2bc6d4749629a33bc9bda84ed907ef0be5156915"
+  },
+  {
+    "id": "rock-cut-graves-at-sunset",
+    "title": "Rock-cut graves at sunset",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast",
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/50",
+    "iso": 1600,
+    "taken": "2026-12-23",
+    "original": "Rock-cut graves at sunset #coast #nature.jpg",
+    "hash": "2f7196519f0bd28f94023ec8c1e3f3298f809263"
+  },
+  {
+    "id": "sea-wall-at-dusk",
+    "title": "Sea wall at dusk",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/30",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "Sea wall at dusk #coast.jpg",
+    "hash": "272661e88261b1d37f7d390da542444d34c0e82e"
+  },
+  {
+    "id": "st-patricks-chapel-ruins",
+    "title": "St Patrick's Chapel ruins",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/40",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "St Patrick's Chapel ruins #architecture #coast.jpg",
+    "hash": "46b44894140c5ffcecb16abb99f6f4db68fe29c2"
+  },
+  {
+    "id": "st-peters-church-heysham",
+    "title": "St Peter's Church, Heysham",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/60",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "St Peter's Church, Heysham #architecture #coast.jpg",
+    "hash": "7eea43490ce6c8018a3ca0e8b0a4d1dc7a0ac211"
+  },
+  {
     "id": "old-market-square",
     "title": "Old Market Square",
     "place": "Nottingham",
