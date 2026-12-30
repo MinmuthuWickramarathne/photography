@@ -1018,68 +1018,6 @@
     "hash": "352d914102bd3a87c7d58a3cfb22b4a3b07d259b"
   },
   {
-    "id": "lining-up-the-shot",
-    "title": "Lining up the shot",
-    "country": "United Kingdom",
-    "tags": [
-      "Behind the camera"
-    ],
-    "width": 2048,
-    "height": 1365,
-    "hdr": true,
-    "camera": "ILCE-6400",
-    "lens": "E 18-135mm F3.5-5.6 OSS",
-    "focal": 50,
-    "aperture": 8.0,
-    "shutter": "1/125",
-    "iso": 500,
-    "taken": "2026-12-25",
-    "original": "DSC00336.jpg",
-    "hash": "39e70cfd60f76c4ad088d55d949b1403b7476e9a"
-  },
-  {
-    "id": "over-the-wall",
-    "title": "Over the wall",
-    "place": "Lancaster",
-    "country": "United Kingdom",
-    "tags": [
-      "Behind the camera"
-    ],
-    "width": 2048,
-    "height": 1365,
-    "hdr": true,
-    "camera": "ILCE-6400",
-    "lens": "E 18-135mm F3.5-5.6 OSS",
-    "focal": 18,
-    "aperture": 8.0,
-    "shutter": "1/125",
-    "iso": 1600,
-    "taken": "2026-12-25",
-    "original": "DSC00375.jpg",
-    "hash": "35cf982a4912dc3c7d61ddfc0ea39ad0c4b5470b"
-  },
-  {
-    "id": "eye-to-the-viewfinder",
-    "title": "Eye to the viewfinder",
-    "place": "Lancaster",
-    "country": "United Kingdom",
-    "tags": [
-      "Behind the camera"
-    ],
-    "width": 2048,
-    "height": 1365,
-    "hdr": true,
-    "camera": "ILCE-6400",
-    "lens": "E 18-135mm F3.5-5.6 OSS",
-    "focal": 57,
-    "aperture": 8.0,
-    "shutter": "1/125",
-    "iso": 2000,
-    "taken": "2026-12-25",
-    "original": "DSC00376.jpg",
-    "hash": "2b56cdfe8fd06b943248acb700255441d21b4173"
-  },
-  {
     "id": "ashton-memorial-from-afar",
     "title": "Ashton Memorial from afar",
     "place": "Lancaster",
@@ -1400,48 +1338,6 @@
     "taken": "2026-12-23",
     "original": "IMG_5084.jpg",
     "hash": "3879c7518b01a608c3d73ba6144eef5d0f75832e"
-  },
-  {
-    "id": "low-angle-nottingham",
-    "title": "Low angle, Nottingham",
-    "place": "Nottingham",
-    "country": "United Kingdom",
-    "tags": [
-      "Behind the camera"
-    ],
-    "width": 2048,
-    "height": 1152,
-    "hdr": true,
-    "camera": "OPPO Find X9 Ultra",
-    "lens": "OPPO Find X9 Ultra tele camera 70mm f/2.2",
-    "focal": 20,
-    "aperture": 2.2,
-    "shutter": "1/115",
-    "iso": 160,
-    "taken": "2026-12-20",
-    "original": "me.jpg",
-    "hash": "980a51fafa925bf760b8baa7aafd6d2be8ba3dec"
-  },
-  {
-    "id": "climbing-the-oak",
-    "title": "Climbing the oak",
-    "place": "Sherwood Forest",
-    "country": "United Kingdom",
-    "tags": [
-      "Nature"
-    ],
-    "width": 2048,
-    "height": 1365,
-    "hdr": true,
-    "camera": "Canon EOS 90D",
-    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
-    "focal": 27,
-    "aperture": 8.0,
-    "shutter": "1/125",
-    "iso": 400,
-    "taken": "2026-10-31",
-    "original": "IMG_4967.jpg",
-    "hash": "e84bd11491e18b3737da85c1b54bbd338d1f12ce"
   },
   {
     "id": "moon-at-dusk",
