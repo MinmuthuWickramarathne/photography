@@ -1,5 +1,26 @@
 [
   {
+    "id": "ashton-memorial",
+    "title": "Ashton Memorial",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5128.jpg",
+    "hash": "772fc067f86591961f83f1ee45dd24041e6cb789"
+  },
+  {
     "id": "churchyard-above-the-bay",
     "title": "Churchyard above the bay",
     "place": "Heysham",
@@ -42,6 +63,28 @@
     "taken": "2026-12-23",
     "original": "Low tide, Morecambe Bay #coast #nature.jpg",
     "hash": "2bc6d4749629a33bc9bda84ed907ef0be5156915"
+  },
+  {
+    "id": "rush-hour-by-the-sea",
+    "title": "Rush hour by the sea",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 3.5,
+    "shutter": "1/1000",
+    "iso": 160,
+    "taken": "2026-06-30",
+    "original": "IMG_3971.jpg",
+    "hash": "3589a03d75fd4efbc123ab1a90a7157ddf57d565"
   },
   {
     "id": "rock-cut-graves-at-sunset",
@@ -87,6 +130,28 @@
     "hash": "272661e88261b1d37f7d390da542444d34c0e82e"
   },
   {
+    "id": "cobbles-near-the-castle",
+    "title": "Cobbles near the castle",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Street",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/100",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5106.jpg",
+    "hash": "47a0d3666d3c4acbaab37bec2cd39f4b9681af45"
+  },
+  {
     "id": "st-patricks-chapel-ruins",
     "title": "St Patrick's Chapel ruins",
     "place": "Heysham",
@@ -129,6 +194,27 @@
     "taken": "2026-12-23",
     "original": "St Peter's Church, Heysham #architecture #coast.jpg",
     "hash": "7eea43490ce6c8018a3ca0e8b0a4d1dc7a0ac211"
+  },
+  {
+    "id": "red-mosque-pettah",
+    "title": "Red Mosque, Pettah",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 320,
+    "taken": "2026-07-19",
+    "original": "IMG_4283.jpg",
+    "hash": "ef679aaa7a466e82caba3051d4296482a8fb9309"
   },
   {
     "id": "old-market-square",
@@ -176,6 +262,27 @@
     "hdr": true
   },
   {
+    "id": "last-light-on-the-main-line",
+    "title": "Last light on the main line",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 50,
+    "aperture": 8.0,
+    "shutter": "1/200",
+    "iso": 100,
+    "taken": "2026-12-25",
+    "original": "IMG_5089-2.jpg",
+    "hash": "9ec1676eceb5bb3ae985cd1c81a928de24284948"
+  },
+  {
     "id": "tower-bridge",
     "title": "Tower Bridge",
     "place": "London",
@@ -217,6 +324,28 @@
     "original": "IMG_4048.jpg",
     "hash": "7fcb8a24d7187468d7ee9dd84652caced14ca573",
     "hdr": true
+  },
+  {
+    "id": "lotus-tower-and-a-lone-rower",
+    "title": "Lotus Tower and a lone rower",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "City",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 200,
+    "taken": "2026-07-03",
+    "original": "IMG_4051.jpg",
+    "hash": "e993cc27ba2e7131991731900f68a9de0f66f849"
   },
   {
     "id": "wollaton-hall-golden-hour",
@@ -261,6 +390,26 @@
     "hdr": true
   },
   {
+    "id": "pendolino-on-the-curve",
+    "title": "Pendolino on the curve",
+    "country": "United Kingdom",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 5.6,
+    "shutter": "1/500",
+    "iso": 1600,
+    "taken": "2026-12-27",
+    "original": "IMG_5157.jpg",
+    "hash": "15bf07229bb505e05bc8b2ef535a7078bf51e9e6"
+  },
+  {
     "id": "underground-arrival",
     "title": "Underground arrival",
     "place": "London",
@@ -284,6 +433,7 @@
   {
     "id": "retired-locomotive",
     "title": "Retired locomotive",
+    "place": "Kadugannawa",
     "country": "Sri Lanka",
     "tags": [
       "Rail"
@@ -300,6 +450,27 @@
     "original": "IMG_3869_2.jpg",
     "hash": "192deb7267cc9422b4dbd910538291b0db43ee7d",
     "hdr": true
+  },
+  {
+    "id": "lone-tree-horton-plains",
+    "title": "Lone tree, Horton Plains",
+    "place": "Horton Plains",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 27,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 200,
+    "taken": "2026-06-09",
+    "original": "IMG_3844.jpg",
+    "hash": "9e64f0508c90585f7b24d3896fbe9422f869e5c5"
   },
   {
     "id": "the-major-oak",
@@ -345,6 +516,27 @@
     "hdr": true
   },
   {
+    "id": "lancaster-castle-gatehouse",
+    "title": "Lancaster Castle gatehouse",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 67,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5108.jpg",
+    "hash": "450f7159fc08a1c444b96b0761bf36d2e2a52daa"
+  },
+  {
     "id": "platform-at-nottingham",
     "title": "Platform at Nottingham",
     "place": "Nottingham",
@@ -387,6 +579,28 @@
     "hdr": true
   },
   {
+    "id": "galle-lighthouse",
+    "title": "Galle lighthouse",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Architecture",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 29,
+    "aperture": 8.0,
+    "shutter": "1/640",
+    "iso": 100,
+    "taken": "2026-07-08",
+    "original": "IMG_4083.jpg",
+    "hash": "5948172107c9623c9f55c6c733fb58fb652ba9a1"
+  },
+  {
     "id": "big-ben-and-a-red-bus",
     "title": "Big Ben and a red bus",
     "place": "London",
@@ -421,6 +635,28 @@
     "original": "IMG_3989.jpg",
     "hash": "a8267884d54b449bf6ac7f2cdaaf93486719bcdf",
     "hdr": true
+  },
+  {
+    "id": "diesel-along-the-shore",
+    "title": "Diesel along the shore",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 27,
+    "aperture": 8.0,
+    "shutter": "1/800",
+    "iso": 1250,
+    "taken": "2026-06-30",
+    "original": "IMG_3999.jpg",
+    "hash": "8cb26234720d7564a0d9bb47478975b35cd69fdd"
   },
   {
     "id": "nottingham-castle",
@@ -463,6 +699,28 @@
     "original": "IMG_4258.jpg",
     "hash": "627af27c9fd185c7382c75adfef41cd2b288fa27",
     "hdr": true
+  },
+  {
+    "id": "footpath-beside-the-railway",
+    "title": "Footpath beside the railway",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Rail",
+      "Street"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 22,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 200,
+    "taken": "2026-12-25",
+    "original": "IMG_5098.jpg",
+    "hash": "d2e030361165066c5478972e529a0c028bc74393"
   },
   {
     "id": "st-pauls-from-the-bridge",
@@ -508,6 +766,28 @@
     "hdr": true
   },
   {
+    "id": "queens-hotel-kandy",
+    "title": "Queen's Hotel, Kandy",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Architecture",
+      "Street"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-06-17",
+    "original": "IMG_3899.jpg",
+    "hash": "ec03302b8cb33be45a62df6e364ec9f1daf09d0f"
+  },
+  {
     "id": "commuter-train",
     "title": "Commuter train",
     "place": "Colombo",
@@ -544,6 +824,28 @@
     "hdr": true
   },
   {
+    "id": "promenade-after-the-rain",
+    "title": "Promenade after the rain",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "City",
+      "Night"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/80",
+    "iso": 3200,
+    "taken": "2026-07-03",
+    "original": "IMG_4069.jpg",
+    "hash": "9243c08c819e1e5504d0906e42abdef611319753"
+  },
+  {
     "id": "mount-lavinia-beach",
     "title": "Mount Lavinia beach",
     "place": "Mount Lavinia",
@@ -564,6 +866,27 @@
     "original": "IMG_4130.jpg",
     "hash": "28623654272a3fd49cf0e7050c5eff4b5c1bb3c1",
     "hdr": true
+  },
+  {
+    "id": "lancaster-cathedral",
+    "title": "Lancaster Cathedral",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/80",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5124.jpg",
+    "hash": "af07c8a4207384113959912f2e0dc047411945fe"
   },
   {
     "id": "under-the-station-roof",
@@ -588,6 +911,27 @@
     "hdr": true
   },
   {
+    "id": "sunset-over-the-reservoir",
+    "title": "Sunset over the reservoir",
+    "place": "Anuradhapura",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 200,
+    "taken": "2026-06-17",
+    "original": "IMG_3911.jpg",
+    "hash": "ddf39d861e3722da254ae2678554d9dcf8042f0f"
+  },
+  {
     "id": "arch-bridge-at-night",
     "title": "Arch bridge at night",
     "place": "Colombo",
@@ -610,6 +954,27 @@
     "hdr": true
   },
   {
+    "id": "engine-no-93",
+    "title": "Engine No. 93",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 50,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 200,
+    "taken": "2026-06-17",
+    "original": "IMG_3866.jpg",
+    "hash": "40d875d6c353c8f41e1921e0ffe1555e97b1d793"
+  },
+  {
     "id": "tram-stop-last-light",
     "title": "Tram stop, last light",
     "place": "Nottingham",
@@ -630,6 +995,1149 @@
     "original": "IMG_5045.jpg",
     "hash": "5e43bb72fb8636a44d5e38c9253dd719242b09f6",
     "hdr": true
+  },
+  {
+    "id": "dome-of-the-ashton-memorial",
+    "title": "Dome of the Ashton Memorial",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 29,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5133.jpg",
+    "hash": "352d914102bd3a87c7d58a3cfb22b4a3b07d259b"
+  },
+  {
+    "id": "lining-up-the-shot",
+    "title": "Lining up the shot",
+    "country": "United Kingdom",
+    "tags": [
+      "Behind the camera"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "ILCE-6400",
+    "lens": "E 18-135mm F3.5-5.6 OSS",
+    "focal": 50,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 500,
+    "taken": "2026-12-25",
+    "original": "DSC00336.jpg",
+    "hash": "39e70cfd60f76c4ad088d55d949b1403b7476e9a"
+  },
+  {
+    "id": "over-the-wall",
+    "title": "Over the wall",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Behind the camera"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "ILCE-6400",
+    "lens": "E 18-135mm F3.5-5.6 OSS",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 1600,
+    "taken": "2026-12-25",
+    "original": "DSC00375.jpg",
+    "hash": "35cf982a4912dc3c7d61ddfc0ea39ad0c4b5470b"
+  },
+  {
+    "id": "eye-to-the-viewfinder",
+    "title": "Eye to the viewfinder",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Behind the camera"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "ILCE-6400",
+    "lens": "E 18-135mm F3.5-5.6 OSS",
+    "focal": 57,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 2000,
+    "taken": "2026-12-25",
+    "original": "DSC00376.jpg",
+    "hash": "2b56cdfe8fd06b943248acb700255441d21b4173"
+  },
+  {
+    "id": "ashton-memorial-from-afar",
+    "title": "Ashton Memorial from afar",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 200,
+    "taken": "2026-12-25",
+    "original": "IMG_5087.jpg",
+    "hash": "0627ecdf9761f5512ca19269447edf566ecbb640"
+  },
+  {
+    "id": "main-line-under-dark-skies",
+    "title": "Main line under dark skies",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 50,
+    "aperture": 8.0,
+    "shutter": "1/200",
+    "iso": 100,
+    "taken": "2026-12-25",
+    "original": "IMG_5088.jpg",
+    "hash": "c52a92d6728845a5edb4550d23f86b5717fb9bae"
+  },
+  {
+    "id": "fells-through-the-branches",
+    "title": "Fells through the branches",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 200,
+    "taken": "2026-12-25",
+    "original": "IMG_5090.jpg",
+    "hash": "4387bdaa78d4e272913be51dbef49a6a9daae921"
+  },
+  {
+    "id": "carlisle-bridge",
+    "title": "Carlisle Bridge",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Rail",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/200",
+    "iso": 200,
+    "taken": "2026-12-25",
+    "original": "IMG_5093.jpg",
+    "hash": "e0335f375f00adbfd7dfdba74318ab2f9afe25be"
+  },
+  {
+    "id": "st-georges-quay",
+    "title": "St George's Quay",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "City",
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 29,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 100,
+    "taken": "2026-12-25",
+    "original": "IMG_5095.jpg",
+    "hash": "5f1812aec2b68b7b101644d1c0d28420e63636f9"
+  },
+  {
+    "id": "st-johns-church-lancaster",
+    "title": "St John's Church, Lancaster",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Architecture",
+      "Street"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 200,
+    "taken": "2026-12-25",
+    "original": "IMG_5102.jpg",
+    "hash": "5e97cff4b1f0341e3438b6b99b85332b2398d848"
+  },
+  {
+    "id": "dusk-over-the-rooftops",
+    "title": "Dusk over the rooftops",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "City"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 92,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 100,
+    "taken": "2026-12-25",
+    "original": "IMG_5109.jpg",
+    "hash": "cb965cf54c1dfd39e306e82164dea220404c1289"
+  },
+  {
+    "id": "along-the-old-wall",
+    "title": "Along the old wall",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/80",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5114.jpg",
+    "hash": "adff7847024b3e855484a44512c5d6972d0c3784"
+  },
+  {
+    "id": "mossy-yard",
+    "title": "Mossy yard",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Street",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/80",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5121.jpg",
+    "hash": "589c2cf103451a2024333cae2383e7c394020a4d"
+  },
+  {
+    "id": "lancaster-skyline",
+    "title": "Lancaster skyline",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Street",
+      "City"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 72,
+    "aperture": 8.0,
+    "shutter": "1/80",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5122.jpg",
+    "hash": "4f32abc95c4310027bbd38e5e177a3ff2918d316"
+  },
+  {
+    "id": "lancaster-canal",
+    "title": "Lancaster Canal",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5126.jpg",
+    "hash": "102ef68fac0b2d4bf80a992406133268a79c0026"
+  },
+  {
+    "id": "view-from-williamson-park",
+    "title": "View from Williamson Park",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 22,
+    "aperture": 8.0,
+    "shutter": "1/160",
+    "iso": 400,
+    "taken": "2026-12-25",
+    "original": "IMG_5140.jpg",
+    "hash": "d229efde5be37e3f8899f228fb484db811b83897"
+  },
+  {
+    "id": "fells-beyond-the-fields",
+    "title": "Fells beyond the fields",
+    "place": "Lancaster",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 128,
+    "aperture": 8.0,
+    "shutter": "1/100",
+    "iso": 800,
+    "taken": "2026-12-25",
+    "original": "IMG_5153.jpg",
+    "hash": "215bf69b193908d39c40e346f9868abc4fc06570"
+  },
+  {
+    "id": "mudflats-at-blue-hour",
+    "title": "Mudflats at blue hour",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast",
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 6.3,
+    "shutter": "1/30",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "IMG_5083.jpg",
+    "hash": "fba444588e352b51ccdb7678d0703e7e471aa61b"
+  },
+  {
+    "id": "promenade-at-blue-hour",
+    "title": "Promenade at blue hour",
+    "place": "Heysham",
+    "country": "United Kingdom",
+    "tags": [
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 6.3,
+    "shutter": "1/30",
+    "iso": 3200,
+    "taken": "2026-12-23",
+    "original": "IMG_5084.jpg",
+    "hash": "3879c7518b01a608c3d73ba6144eef5d0f75832e"
+  },
+  {
+    "id": "low-angle-nottingham",
+    "title": "Low angle, Nottingham",
+    "place": "Nottingham",
+    "country": "United Kingdom",
+    "tags": [
+      "Behind the camera"
+    ],
+    "width": 2048,
+    "height": 1152,
+    "hdr": true,
+    "camera": "OPPO Find X9 Ultra",
+    "lens": "OPPO Find X9 Ultra tele camera 70mm f/2.2",
+    "focal": 20,
+    "aperture": 2.2,
+    "shutter": "1/115",
+    "iso": 160,
+    "taken": "2026-12-20",
+    "original": "me.jpg",
+    "hash": "980a51fafa925bf760b8baa7aafd6d2be8ba3dec"
+  },
+  {
+    "id": "climbing-the-oak",
+    "title": "Climbing the oak",
+    "place": "Sherwood Forest",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 27,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 400,
+    "taken": "2026-10-31",
+    "original": "IMG_4967.jpg",
+    "hash": "e84bd11491e18b3737da85c1b54bbd338d1f12ce"
+  },
+  {
+    "id": "moon-at-dusk",
+    "title": "Moon at dusk",
+    "place": "Nottingham",
+    "country": "United Kingdom",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 5.6,
+    "shutter": "1/125",
+    "iso": 100,
+    "taken": "2026-08-23",
+    "original": "IMG_4515.jpg",
+    "hash": "d1d9cd846187db9e70d4203ab376bdd83757f0c2"
+  },
+  {
+    "id": "the-royal-children",
+    "title": "The Royal Children",
+    "place": "Nottingham",
+    "country": "United Kingdom",
+    "tags": [
+      "Street",
+      "Night"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 95,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 6400,
+    "taken": "2026-08-23",
+    "original": "IMG_4535.jpg",
+    "hash": "2fbfd03717f56888c2e3c50021b1c02a758525ae"
+  },
+  {
+    "id": "palm-island",
+    "title": "Palm island",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 200,
+    "taken": "2026-07-24",
+    "original": "IMG_4327.jpg",
+    "hash": "96c2ef10aff114d7288da534cafff685ddf71d76"
+  },
+  {
+    "id": "pylon-over-the-paddy",
+    "title": "Pylon over the paddy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 29,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 320,
+    "taken": "2026-07-24",
+    "original": "IMG_4331.jpg",
+    "hash": "ea466380835865d817a2e1966a17ae46b7c58f7f"
+  },
+  {
+    "id": "handcarts-at-rest",
+    "title": "Handcarts at rest",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 42,
+    "aperture": 8.0,
+    "shutter": "1/320",
+    "iso": 400,
+    "taken": "2026-07-19",
+    "original": "IMG_4291.jpg",
+    "hash": "0b92f9845ad9fd17e45a0d6f8f44d7cb44d03c80"
+  },
+  {
+    "id": "bay-at-galle",
+    "title": "Bay at Galle",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/800",
+    "iso": 100,
+    "taken": "2026-07-08",
+    "original": "IMG_4084.jpg",
+    "hash": "436933a5e35d61f7e4ad58cb4c98a7abb0b482a2"
+  },
+  {
+    "id": "rocks-off-galle-fort",
+    "title": "Rocks off Galle Fort",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/800",
+    "iso": 100,
+    "taken": "2026-07-08",
+    "original": "IMG_4085.jpg",
+    "hash": "7df279f5e46f8a66627648168af927423593e37c"
+  },
+  {
+    "id": "mask-shop",
+    "title": "Mask shop",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street"
+    ],
+    "width": 2048,
+    "height": 1599,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 22,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 200,
+    "taken": "2026-07-08",
+    "original": "IMG_4086.jpg",
+    "hash": "8ee8ea99a18a29b1ecec4e2f02f6235ba68986ea"
+  },
+  {
+    "id": "fort-street-in-the-sun",
+    "title": "Fort street in the sun",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street",
+      "Architecture"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 200,
+    "taken": "2026-07-08",
+    "original": "IMG_4090.jpg",
+    "hash": "2081ccab314a0a758d790c2ad246a16cb84b14c1"
+  },
+  {
+    "id": "yellow-colonnade",
+    "title": "Yellow colonnade",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street",
+      "Architecture"
+    ],
+    "width": 2048,
+    "height": 1116,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/500",
+    "iso": 200,
+    "taken": "2026-07-08",
+    "original": "IMG_4093.jpg",
+    "hash": "13e7081f6b013401132df03c331f626fbb0558c8"
+  },
+  {
+    "id": "church-behind-the-verandah",
+    "title": "Church behind the verandah",
+    "place": "Galle",
+    "country": "Sri Lanka",
+    "tags": [
+      "Architecture",
+      "Street"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/500",
+    "iso": 200,
+    "taken": "2026-07-08",
+    "original": "IMG_4096.jpg",
+    "hash": "7630d489c9d8890ad28b6814d97721c74244cafb"
+  },
+  {
+    "id": "colombo-in-the-haze",
+    "title": "Colombo in the haze",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "City"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-07-03",
+    "original": "IMG_4036.jpg",
+    "hash": "afad64e41c86b1b9b506a27dc938a88eeca0934c"
+  },
+  {
+    "id": "towers-by-the-ocean",
+    "title": "Towers by the ocean",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "City",
+      "Coast"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-07-03",
+    "original": "IMG_4041.jpg",
+    "hash": "1f821bd1cbbde297fba7b1ae16fc9d41a692dd6c"
+  },
+  {
+    "id": "beira-lake-from-above",
+    "title": "Beira Lake from above",
+    "place": "Colombo",
+    "country": "Sri Lanka",
+    "tags": [
+      "City"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-07-03",
+    "original": "IMG_4043.jpg",
+    "hash": "4a2620cfaa406987711d946989ce67f54824b0c9"
+  },
+  {
+    "id": "black-railcar",
+    "title": "Black railcar",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 640,
+    "taken": "2026-06-17",
+    "original": "IMG_3873.jpg",
+    "hash": "d1dc388eed747fd4c829ca89518ce3666dba66b5"
+  },
+  {
+    "id": "dawson-tower",
+    "title": "Dawson Tower",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 135,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 100,
+    "taken": "2026-06-17",
+    "original": "IMG_3874.jpg",
+    "hash": "0b004f6e78119a44cf1ceb0b9dfc88469f49b76d"
+  },
+  {
+    "id": "drivers-desk",
+    "title": "Driver's desk",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 4000,
+    "taken": "2026-06-17",
+    "original": "IMG_3876.jpg",
+    "hash": "b0e9a1bd8e7bce4e4a1ef9cf62c03fab133c83b3"
+  },
+  {
+    "id": "railcar-613",
+    "title": "Railcar 613",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 7.1,
+    "shutter": "1/60",
+    "iso": 125,
+    "taken": "2026-06-17",
+    "original": "IMG_3882.jpg",
+    "hash": "e4d5f52fb77c6762289b4c080281294d9d2c27ca"
+  },
+  {
+    "id": "inside-the-old-cab",
+    "title": "Inside the old cab",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 7.1,
+    "shutter": "1/80",
+    "iso": 500,
+    "taken": "2026-06-17",
+    "original": "IMG_3883.jpg",
+    "hash": "8635e3c201cfa98d3ed1fc89de34e7993b6d7f64"
+  },
+  {
+    "id": "pressure-gauge",
+    "title": "Pressure gauge",
+    "place": "Kadugannawa",
+    "country": "Sri Lanka",
+    "tags": [
+      "Rail"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 18,
+    "aperture": 7.1,
+    "shutter": "1/50",
+    "iso": 6400,
+    "taken": "2026-06-17",
+    "original": "IMG_3889.jpg",
+    "hash": "ebd3c369eac89a333e2fc484eeb108e316981d54"
+  },
+  {
+    "id": "tuk-tuks-at-the-crossing",
+    "title": "Tuk-tuks at the crossing",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street",
+      "Architecture"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 56,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 400,
+    "taken": "2026-06-17",
+    "original": "IMG_3901.jpg",
+    "hash": "829947b23e249b301678bd8a2199167b0fb71232"
+  },
+  {
+    "id": "temple-across-kandy-lake",
+    "title": "Temple across Kandy Lake",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature",
+      "Architecture"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-06-17",
+    "original": "IMG_3903.jpg",
+    "hash": "33994c5bf58fa0eac1587be4361cc18a10f8a492"
+  },
+  {
+    "id": "fish-in-kandy-lake",
+    "title": "Fish in Kandy Lake",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 320,
+    "taken": "2026-06-17",
+    "original": "IMG_3906.jpg",
+    "hash": "6f3fe675b60831c0239dbf0c7c5d0f21b7e9ceb1"
+  },
+  {
+    "id": "kandy-lakeside",
+    "title": "Kandy lakeside",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 42,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 160,
+    "taken": "2026-06-17",
+    "original": "IMG_3907.jpg",
+    "hash": "36a5a51acfb5fd567d7888562124735dadcdb7e2"
+  },
+  {
+    "id": "lakeside-walk",
+    "title": "Lakeside walk",
+    "place": "Kandy",
+    "country": "Sri Lanka",
+    "tags": [
+      "Street"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 42,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 320,
+    "taken": "2026-06-17",
+    "original": "IMG_3909.jpg",
+    "hash": "ce1bb2665e0a00bbecc106be51c62fa7f699bc52"
+  },
+  {
+    "id": "white-stupa-across-the-water",
+    "title": "White stupa across the water",
+    "place": "Anuradhapura",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature",
+      "Architecture"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 92,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 320,
+    "taken": "2026-06-17",
+    "original": "IMG_3910.jpg",
+    "hash": "9d1047aee1068e5326783e9633658ef5f6bfd2a3"
+  },
+  {
+    "id": "under-the-old-trees",
+    "title": "Under the old trees",
+    "place": "Anuradhapura",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 3200,
+    "taken": "2026-06-17",
+    "original": "IMG_3916.jpg",
+    "hash": "80d55ae6b0c222bc5c7738a29239e40f28649158"
+  },
+  {
+    "id": "along-the-reservoir-bank",
+    "title": "Along the reservoir bank",
+    "place": "Anuradhapura",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 3200,
+    "taken": "2026-06-17",
+    "original": "IMG_3917.jpg",
+    "hash": "55302be23e0300e97237e70fe7772515c96a66d5"
+  },
+  {
+    "id": "grassland-in-the-wind",
+    "title": "Grassland in the wind",
+    "place": "Horton Plains",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 250,
+    "taken": "2026-06-09",
+    "original": "IMG_3841.jpg",
+    "hash": "e15aae24915bf9c3f205ddb0075d7d216b005ce3"
+  },
+  {
+    "id": "road-across-the-plains",
+    "title": "Road across the plains",
+    "place": "Horton Plains",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 85,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 100,
+    "taken": "2026-06-09",
+    "original": "IMG_3846.jpg",
+    "hash": "01be0eb71449467058257d299a896fb921726d24"
+  },
+  {
+    "id": "hills-beyond-the-edge",
+    "title": "Hills beyond the edge",
+    "place": "Horton Plains",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 2048,
+    "height": 1365,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 50,
+    "aperture": 8.0,
+    "shutter": "1/400",
+    "iso": 100,
+    "taken": "2026-06-09",
+    "original": "IMG_3848.jpg",
+    "hash": "cded7d356b1b7f64cd2a9faef0cbf853c50198d7"
+  },
+  {
+    "id": "bend-in-the-forest-road",
+    "title": "Bend in the forest road",
+    "place": "Horton Plains",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 24,
+    "aperture": 8.0,
+    "shutter": "1/125",
+    "iso": 100,
+    "taken": "2026-06-09",
+    "original": "IMG_3858.jpg",
+    "hash": "7487cd448ac8bbd9d81badc571d772ce025dbb0a"
+  },
+  {
+    "id": "tea-country-under-cloud",
+    "title": "Tea country under cloud",
+    "country": "Sri Lanka",
+    "tags": [
+      "Nature"
+    ],
+    "width": 1365,
+    "height": 2048,
+    "hdr": true,
+    "camera": "Canon EOS 90D",
+    "lens": "EF-S18-135mm f/3.5-5.6 IS USM",
+    "focal": 35,
+    "aperture": 8.0,
+    "shutter": "1/250",
+    "iso": 400,
+    "taken": "2026-06-08",
+    "original": "IMG_3813.jpg",
+    "hash": "ce8da07e8f96bfec79631c370afc9bb7a3af8fce"
   },
   {
     "id": "independence-memorial-hall",
@@ -3257,6 +4765,7 @@
   {
     "id": "green-locomotive-at-rest",
     "title": "Green locomotive at rest",
+    "place": "Kadugannawa",
     "country": "Sri Lanka",
     "tags": [
       "Rail"
@@ -3277,6 +4786,7 @@
   {
     "id": "old-railcar-under-the-trees",
     "title": "Old railcar under the trees",
+    "place": "Kadugannawa",
     "country": "Sri Lanka",
     "tags": [
       "Rail",
