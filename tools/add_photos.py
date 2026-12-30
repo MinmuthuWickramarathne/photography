@@ -35,6 +35,8 @@ INBOX = ROOT / "add-photos"
 DONE = INBOX / "added"
 BIG, SMALL = ROOT / "photos", ROOT / "photos" / "s"
 MANIFEST, PLACES = ROOT / "photos.json", ROOT / "places.json"
+SITEMAP = ROOT / "sitemap.xml"
+SITE_URL = "https://minmuthuwickramarathne.github.io/photography/"  # change this (and the links in the head of index.html) if the site moves
 BIG_PX, SMALL_PX = 2048, 900
 IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp"}
 
@@ -282,11 +284,22 @@ def move_done(f, rel):
     shutil.move(str(f), str(target))
 
 
+def write_sitemap():
+    """List the page and every photo in sitemap.xml, so Google can find the pictures."""
+    images = "".join(f"    <image:image><image:loc>{SITE_URL}photos/{p['id']}.jpg</image:loc></image:image>\n"
+                     for p in load_json(MANIFEST, []))
+    SITEMAP.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                       'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+                       f"  <url>\n    <loc>{SITE_URL}</loc>\n{images}  </url>\n</urlset>\n", encoding="utf-8")
+
+
 def publish(added, removed):
     if git("rev-parse", "--is-inside-work-tree").returncode:
         print("This folder is not a Git repository yet, so nothing was published.")
         return
-    git("add", "-A", "--", "index.html", "photos.json", "places.json", "photos", "favicon.svg", "README.md")
+    write_sitemap()
+    git("add", "-A", "--", "index.html", "photos.json", "places.json", "sitemap.xml", "photos", "favicon.svg", "README.md")
     if not git("diff", "--cached", "--quiet").returncode:
         print("Nothing new to publish.")
         return
